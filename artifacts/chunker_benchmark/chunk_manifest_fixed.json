@@ -1,0 +1,79 @@
+{
+  "video_id": "benchmark_multiscene",
+  "video_path": "artifacts/chunker_benchmark\\synthetic_chunk_test\\benchmark_multiscene.mp4",
+  "total_duration_s": 120.0,
+  "strategy": "fixed_duration_baseline",
+  "policy_name": "fixed_duration",
+  "num_parents": 1,
+  "num_chunks": 3,
+  "average_chunk_duration_s": 44.0,
+  "overlap_ratio": 0.1,
+  "processing_time_s": 0.0001,
+  "throughput_factor": 1920000.13,
+  "metadata": {},
+  "parent_segments": [
+    {
+      "segment_id": "benchmark_multiscene_p00",
+      "segment_index": 0,
+      "start_s": 0.0,
+      "end_s": 120.0,
+      "duration_s": 120.0,
+      "start_ms": 0,
+      "end_ms": 120000,
+      "child_chunk_ids": [
+        "benchmark_multiscene_c000",
+        "benchmark_multiscene_c001",
+        "benchmark_multiscene_c002"
+      ],
+      "topic_label": "Fixed Section 1",
+      "metadata": {}
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "benchmark_multiscene_c000",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 0,
+      "start_s": 0.0,
+      "end_s": 60.0,
+      "duration_s": 60.0,
+      "start_ms": 0,
+      "end_ms": 60000,
+      "boundary_type": "fixed_window",
+      "boundary_confidence": 0.5,
+      "metadata": {
+        "step_s": 54.0
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c001",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 1,
+      "start_s": 54.0,
+      "end_s": 114.0,
+      "duration_s": 60.0,
+      "start_ms": 54000,
+      "end_ms": 114000,
+      "boundary_type": "fixed_window",
+      "boundary_confidence": 0.5,
+      "metadata": {
+        "step_s": 54.0
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c002",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 2,
+      "start_s": 108.0,
+      "end_s": 120.0,
+      "duration_s": 12.0,
+      "start_ms": 108000,
+      "end_ms": 120000,
+      "boundary_type": "fixed_window",
+      "boundary_confidence": 0.5,
+      "metadata": {
+        "step_s": 54.0
+      }
+    }
+  ]
+}

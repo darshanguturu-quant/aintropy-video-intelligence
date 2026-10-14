@@ -1,0 +1,127 @@
+{
+  "video_id": "benchmark_multiscene",
+  "video_path": "artifacts/chunker_benchmark\\synthetic_chunk_test\\benchmark_multiscene.mp4",
+  "total_duration_s": 120.0,
+  "strategy": "blind_scenecut_baseline",
+  "policy_name": "blind_scenecut",
+  "num_parents": 1,
+  "num_chunks": 6,
+  "average_chunk_duration_s": 20.0,
+  "overlap_ratio": 0.0,
+  "processing_time_s": 0.2893,
+  "throughput_factor": 414.73,
+  "metadata": {},
+  "parent_segments": [
+    {
+      "segment_id": "benchmark_multiscene_p00",
+      "segment_index": 0,
+      "start_s": 0.0,
+      "end_s": 120.0,
+      "duration_s": 120.0,
+      "start_ms": 0,
+      "end_ms": 120000,
+      "child_chunk_ids": [
+        "benchmark_multiscene_c000",
+        "benchmark_multiscene_c001",
+        "benchmark_multiscene_c002",
+        "benchmark_multiscene_c003",
+        "benchmark_multiscene_c004",
+        "benchmark_multiscene_c005"
+      ],
+      "topic_label": "Fixed Section 1",
+      "metadata": {}
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "benchmark_multiscene_c000",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 0,
+      "start_s": 0.0,
+      "end_s": 20.0,
+      "duration_s": 20.0,
+      "start_ms": 0,
+      "end_ms": 20000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.8,
+      "metadata": {
+        "unconstrained_scene": true
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c001",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 1,
+      "start_s": 20.0,
+      "end_s": 40.0,
+      "duration_s": 20.0,
+      "start_ms": 20000,
+      "end_ms": 40000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.8,
+      "metadata": {
+        "unconstrained_scene": true
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c002",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 2,
+      "start_s": 40.0,
+      "end_s": 60.0,
+      "duration_s": 20.0,
+      "start_ms": 40000,
+      "end_ms": 60000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.8,
+      "metadata": {
+        "unconstrained_scene": true
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c003",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 3,
+      "start_s": 60.0,
+      "end_s": 80.0,
+      "duration_s": 20.0,
+      "start_ms": 60000,
+      "end_ms": 80000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.8,
+      "metadata": {
+        "unconstrained_scene": true
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c004",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 4,
+      "start_s": 80.0,
+      "end_s": 100.0,
+      "duration_s": 20.0,
+      "start_ms": 80000,
+      "end_ms": 100000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.8,
+      "metadata": {
+        "unconstrained_scene": true
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c005",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 5,
+      "start_s": 100.0,
+      "end_s": 120.0,
+      "duration_s": 20.0,
+      "start_ms": 100000,
+      "end_ms": 120000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.8,
+      "metadata": {
+        "unconstrained_scene": true
+      }
+    }
+  ]
+}

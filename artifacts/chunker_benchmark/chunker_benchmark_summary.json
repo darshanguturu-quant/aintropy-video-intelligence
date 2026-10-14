@@ -1,0 +1,53 @@
+{
+  "fixed_duration_baseline": {
+    "model_name": "fixed_duration_baseline",
+    "boundary_precision": 0.5,
+    "boundary_recall": 0.2,
+    "boundary_f1": 0.2857,
+    "overlap_ratio": 0.1,
+    "overlap_compliant": true,
+    "duration_compliance_pct": 66.67,
+    "avg_chunk_duration_s": 44.0,
+    "std_chunk_duration_s": 22.63,
+    "min_chunk_duration_s": 12.0,
+    "max_chunk_duration_s": 60.0,
+    "num_chunks": 3,
+    "throughput_factor": 1920000.1,
+    "avg_boundary_distance_s": 7.0,
+    "processing_time_s": 0.0001
+  },
+  "blind_scenecut_baseline": {
+    "model_name": "blind_scenecut_baseline",
+    "boundary_precision": 1.0,
+    "boundary_recall": 1.0,
+    "boundary_f1": 1.0,
+    "overlap_ratio": 0.0,
+    "overlap_compliant": false,
+    "duration_compliance_pct": 0.0,
+    "avg_chunk_duration_s": 20.0,
+    "std_chunk_duration_s": 0.0,
+    "min_chunk_duration_s": 20.0,
+    "max_chunk_duration_s": 20.0,
+    "num_chunks": 6,
+    "throughput_factor": 414.7,
+    "avg_boundary_distance_s": 0.0,
+    "processing_time_s": 0.2893
+  },
+  "intelligent_content_aware": {
+    "model_name": "intelligent_content_aware",
+    "boundary_precision": 1.0,
+    "boundary_recall": 0.2,
+    "boundary_f1": 0.3333,
+    "overlap_ratio": 0.1,
+    "overlap_compliant": true,
+    "duration_compliance_pct": 100.0,
+    "avg_chunk_duration_s": 63.0,
+    "std_chunk_duration_s": 3.0,
+    "min_chunk_duration_s": 60.0,
+    "max_chunk_duration_s": 66.0,
+    "num_chunks": 2,
+    "throughput_factor": 325.2,
+    "avg_boundary_distance_s": 0.0,
+    "processing_time_s": 0.369
+  }
+}

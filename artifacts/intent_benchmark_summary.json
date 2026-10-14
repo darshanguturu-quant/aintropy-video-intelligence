@@ -1,0 +1,138 @@
+{
+  "rule_based": {
+    "model_name": "Rule-Based Regex Baseline",
+    "macro_f1": 0.5016,
+    "per_class_metrics": {
+      "whole_video": {
+        "precision": 1.0,
+        "recall": 0.2727,
+        "f1": 0.4286,
+        "support": 11
+      },
+      "frame_level": {
+        "precision": 1.0,
+        "recall": 0.2273,
+        "f1": 0.3704,
+        "support": 22
+      },
+      "clip_level": {
+        "precision": 0.5455,
+        "recall": 1.0,
+        "f1": 0.7059,
+        "support": 30
+      }
+    },
+    "expected_calibration_error": 0.1032,
+    "brier_score": 0.5095,
+    "p50_latency_ms": 0.084,
+    "p95_latency_ms": 0.287,
+    "peak_memory_mb": 0.02,
+    "model_size_mb": 0.0,
+    "escalation_rate_pct": 0.0,
+    "catastrophic_error_rate_pct": 0.0,
+    "ambiguity_rate_pct": 0.0,
+    "num_samples": 63
+  },
+  "tfidf_only": {
+    "model_name": "TF-IDF + LR (Stage 1 Alone)",
+    "macro_f1": 0.6652,
+    "per_class_metrics": {
+      "whole_video": {
+        "precision": 0.75,
+        "recall": 0.5455,
+        "f1": 0.6316,
+        "support": 11
+      },
+      "frame_level": {
+        "precision": 0.6087,
+        "recall": 0.6364,
+        "f1": 0.6222,
+        "support": 22
+      },
+      "clip_level": {
+        "precision": 0.7188,
+        "recall": 0.7667,
+        "f1": 0.7419,
+        "support": 30
+      }
+    },
+    "expected_calibration_error": 0.1803,
+    "brier_score": 0.4956,
+    "p50_latency_ms": 15.793,
+    "p95_latency_ms": 26.428,
+    "peak_memory_mb": 0.22,
+    "model_size_mb": 0.57,
+    "escalation_rate_pct": 0.0,
+    "catastrophic_error_rate_pct": 18.18,
+    "ambiguity_rate_pct": 0.0,
+    "num_samples": 63
+  },
+  "embedding_only": {
+    "model_name": "Sentence-Embedding Only (Stage 2 Alone)",
+    "macro_f1": 0.735,
+    "per_class_metrics": {
+      "whole_video": {
+        "precision": 0.7692,
+        "recall": 0.9091,
+        "f1": 0.8333,
+        "support": 11
+      },
+      "frame_level": {
+        "precision": 0.64,
+        "recall": 0.7273,
+        "f1": 0.6809,
+        "support": 22
+      },
+      "clip_level": {
+        "precision": 0.76,
+        "recall": 0.6333,
+        "f1": 0.6909,
+        "support": 30
+      }
+    },
+    "expected_calibration_error": 0.2129,
+    "brier_score": 0.4586,
+    "p50_latency_ms": 89.581,
+    "p95_latency_ms": 136.246,
+    "peak_memory_mb": 0.13,
+    "model_size_mb": 88.02,
+    "escalation_rate_pct": 100.0,
+    "catastrophic_error_rate_pct": 9.09,
+    "ambiguity_rate_pct": 0.0,
+    "num_samples": 63
+  },
+  "cascaded_hybrid": {
+    "model_name": "Cascaded Hybrid (TF-IDF Gate + Sentence Embeddings)",
+    "macro_f1": 0.7245,
+    "per_class_metrics": {
+      "whole_video": {
+        "precision": 1.0,
+        "recall": 0.6364,
+        "f1": 0.7778,
+        "support": 11
+      },
+      "frame_level": {
+        "precision": 0.8462,
+        "recall": 0.5,
+        "f1": 0.6286,
+        "support": 22
+      },
+      "clip_level": {
+        "precision": 0.6512,
+        "recall": 0.9333,
+        "f1": 0.7671,
+        "support": 30
+      }
+    },
+    "expected_calibration_error": 0.2066,
+    "brier_score": 0.4322,
+    "p50_latency_ms": 100.832,
+    "p95_latency_ms": 207.318,
+    "peak_memory_mb": 0.27,
+    "model_size_mb": 88.59,
+    "escalation_rate_pct": 100.0,
+    "catastrophic_error_rate_pct": 0.0,
+    "ambiguity_rate_pct": 34.92,
+    "num_samples": 63
+  }
+}

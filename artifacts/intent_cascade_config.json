@@ -1,0 +1,13 @@
+{
+  "escalation_threshold": 0.82,
+  "margin_threshold": 0.3,
+  "ambiguity_threshold": 0.45,
+  "ambiguity_mode": "ambiguous",
+  "classes": [
+    "whole_video",
+    "frame_level",
+    "clip_level"
+  ],
+  "stage1_path": "artifacts\\intent_stage1.joblib",
+  "stage2_path": "artifacts\\intent_stage2.joblib"
+}

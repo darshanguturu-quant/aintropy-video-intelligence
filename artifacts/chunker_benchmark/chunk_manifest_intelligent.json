@@ -1,0 +1,71 @@
+{
+  "video_id": "benchmark_multiscene",
+  "video_path": "artifacts/chunker_benchmark\\synthetic_chunk_test\\benchmark_multiscene.mp4",
+  "total_duration_s": 120.0,
+  "strategy": "intelligent_content_aware",
+  "policy_name": "news_lecture",
+  "num_parents": 1,
+  "num_chunks": 2,
+  "average_chunk_duration_s": 63.0,
+  "overlap_ratio": 0.1,
+  "processing_time_s": 0.369,
+  "throughput_factor": 325.19,
+  "metadata": {
+    "target_duration_s": 60.0,
+    "min_duration_s": 30.0,
+    "max_duration_s": 75.0,
+    "configured_overlap": 0.1,
+    "candidates_detected": 5
+  },
+  "parent_segments": [
+    {
+      "segment_id": "benchmark_multiscene_p00",
+      "segment_index": 0,
+      "start_s": 0.0,
+      "end_s": 120.0,
+      "duration_s": 120.0,
+      "start_ms": 0,
+      "end_ms": 120000,
+      "child_chunk_ids": [
+        "benchmark_multiscene_c000",
+        "benchmark_multiscene_c001"
+      ],
+      "topic_label": "Topic Section 1",
+      "metadata": {}
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "benchmark_multiscene_c000",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 0,
+      "start_s": 0.0,
+      "end_s": 60.0,
+      "duration_s": 60.0,
+      "start_ms": 0,
+      "end_ms": 60000,
+      "boundary_type": "scene_cut",
+      "boundary_confidence": 0.994,
+      "metadata": {
+        "target_duration_s": 60.0,
+        "tolerance_s": 12.0
+      }
+    },
+    {
+      "chunk_id": "benchmark_multiscene_c001",
+      "parent_id": "benchmark_multiscene_p00",
+      "chunk_index": 1,
+      "start_s": 54.0,
+      "end_s": 120.0,
+      "duration_s": 66.0,
+      "start_ms": 54000,
+      "end_ms": 120000,
+      "boundary_type": "video_end",
+      "boundary_confidence": 1.0,
+      "metadata": {
+        "target_duration_s": 60.0,
+        "tolerance_s": 12.0
+      }
+    }
+  ]
+}

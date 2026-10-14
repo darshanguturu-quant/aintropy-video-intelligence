@@ -1,0 +1,18 @@
+{
+  "escalation_threshold": 0.85,
+  "fallback_threshold": 0.35,
+  "fallback_class": "general",
+  "classes": [
+    "gameplay",
+    "egocentric",
+    "podcast",
+    "wildlife",
+    "sports",
+    "news_lecture",
+    "meetings",
+    "surveillance",
+    "concert",
+    "film_animation",
+    "general"
+  ]
+}

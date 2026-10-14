@@ -1,0 +1,15 @@
+# AIntropy Evaluation Runner Configuration
+# Grader Bot runs these commands exactly as written, in this order, from a fresh checkout.
+# Keep every command non-interactive and idempotent.
+
+setup_commands:
+  - "pip install -r requirements.txt"
+
+run_commands:
+  - "python src/main.py --help"
+  - "python src/main.py benchmark-classifier-cascade"
+
+test_commands:
+  - "python -m pytest tests/ -v"
+
+notes: "Task 1: Cascaded Hybrid Video Type Classifier. Runs on lightweight multi-core CPU. Stage 1 uses metadata and coarse color features; Stage 2 uses adaptive frame sampling and CLIP embeddings for uncertain predictions."
