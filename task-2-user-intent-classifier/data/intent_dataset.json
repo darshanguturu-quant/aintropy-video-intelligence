@@ -1,0 +1,3070 @@
+{
+  "metadata": {
+    "version": "1.2.0",
+    "seed": 42,
+    "total_samples": 325,
+    "clean_samples": 315,
+    "ambiguous_samples": 10,
+    "num_videos": 105,
+    "splits": {
+      "train_count": 189,
+      "val_count": 63,
+      "test_count": 63,
+      "test_challenge_count": 73
+    },
+    "class_distribution_train": {
+      "whole_video": 28,
+      "frame_level": 72,
+      "clip_level": 89
+    },
+    "class_distribution_val": {
+      "whole_video": 12,
+      "frame_level": 22,
+      "clip_level": 29
+    },
+    "class_distribution_test": {
+      "whole_video": 11,
+      "frame_level": 22,
+      "clip_level": 30
+    }
+  },
+  "train": [
+    {
+      "query_id": "020-1",
+      "video_id": "YPaLGP_xr-w",
+      "query": "Based on the video, which of the following statements provides the most accurate explanation for why the Statue of Liberty is green in color?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "020-2",
+      "video_id": "YPaLGP_xr-w",
+      "query": "How did the photographer who took pictures of the three tourists in the video take the photo?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "020-3",
+      "video_id": "YPaLGP_xr-w",
+      "query": "Based on the information provided by the video, where is the best spot for tourists to take aerial photos of the sculpture mentioned in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "024-1",
+      "video_id": "jkNxmTrrZSk",
+      "query": "What does the video depict?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "024-2",
+      "video_id": "jkNxmTrrZSk",
+      "query": "Which object is depicted as a small flying black dot at the start of the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "024-3",
+      "video_id": "jkNxmTrrZSk",
+      "query": "What might be the primary focus of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "055-1",
+      "video_id": "K0mjUgHKfJo",
+      "query": "How many circles can be observed in the first few seconds of the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "055-2",
+      "video_id": "K0mjUgHKfJo",
+      "query": "Based on the information provided by the video, what is the reason for the phenomenon that the atmospheric temperature in some places is lower than the sea water temperature?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "055-3",
+      "video_id": "K0mjUgHKfJo",
+      "query": "What is the red color in the circle most likely to represent?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "059-1",
+      "video_id": "NEFG7YcIDcI",
+      "query": "Which ocean do the thunderstorms in the video need to cross before they reach America?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "059-2",
+      "video_id": "NEFG7YcIDcI",
+      "query": "What does the speaker in the video dress like?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "059-3",
+      "video_id": "NEFG7YcIDcI",
+      "query": "Which of the following statement is true according to the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "073-1",
+      "video_id": "7iXM5aq53Ts",
+      "query": "As depicted in the video, which smart phone is advertised on the screen of the laptop?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "073-2",
+      "video_id": "7iXM5aq53Ts",
+      "query": "What is the icon of Keyborad Cleaner app shown in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "073-3",
+      "video_id": "7iXM5aq53Ts",
+      "query": "What does the man use to clean the keyboard in this video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "103-1",
+      "video_id": "G267g0DpCVg",
+      "query": "Which item  does the man throw into the trash at the beginning of the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "103-2",
+      "video_id": "G267g0DpCVg",
+      "query": "What is the man in the video eating?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "103-3",
+      "video_id": "G267g0DpCVg",
+      "query": "Why did the man in the video laugh at the end?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "124-1",
+      "video_id": "c0siCya457M",
+      "query": "According to the video, which of the following events occurred in India?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "124-2",
+      "video_id": "c0siCya457M",
+      "query": "According to the video, what is the primary demand of farmers?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "124-3",
+      "video_id": "c0siCya457M",
+      "query": "What colour is the news presenter's coat?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "136-1",
+      "video_id": "LlajSKnbcGk",
+      "query": "According to the video, how many persons are shot to death by the player before he is dead?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "136-2",
+      "video_id": "LlajSKnbcGk",
+      "query": "What color are his gloves in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "136-3",
+      "video_id": "LlajSKnbcGk",
+      "query": "Where is the player finally dead?",
+      "intent": "frame_level",
+      "task_type": "Spatial Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "167-1",
+      "video_id": "913JhnW28U4",
+      "query": "From which country does the first-place athlete in the video originate?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "167-2",
+      "video_id": "913JhnW28U4",
+      "query": "What swimming stroke does the athlete in the video use?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "167-3",
+      "video_id": "913JhnW28U4",
+      "query": "What is the time difference in seconds between the second and third place in the competition results shown at the end of the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "176-1",
+      "video_id": "wGfRSojH0PE",
+      "query": "What is the score after this game?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "176-2",
+      "video_id": "wGfRSojH0PE",
+      "query": "What is the man in black doing while standing beside the field and in front of the Dove board?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "176-3",
+      "video_id": "wGfRSojH0PE",
+      "query": "How did the white team win this game?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "182-1",
+      "video_id": "2QTiAmvygC4",
+      "query": "Which color of pants is the person wearing while playing the piano in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "182-2",
+      "video_id": "2QTiAmvygC4",
+      "query": "What is the exact number of performers in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "182-3",
+      "video_id": "2QTiAmvygC4",
+      "query": "What is happening in the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "204-1",
+      "video_id": "pcm_E7UoKLo",
+      "query": "According to the video, what country does the shortest woman in the world come from?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "204-2",
+      "video_id": "pcm_E7UoKLo",
+      "query": "According to the opening scene of the video, what color tie is the man wearing with his suit?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "204-3",
+      "video_id": "pcm_E7UoKLo",
+      "query": "Based on the video, which statement is true regarding the height comparison of the world's shortest man and shortest woman?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "212-1",
+      "video_id": "026dzf-vc5g",
+      "query": "Which skill is not included in the little girl's performance?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "212-2",
+      "video_id": "026dzf-vc5g",
+      "query": "According to the little girl's expression, how does she feel after finishing her performance?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "212-3",
+      "video_id": "026dzf-vc5g",
+      "query": "What is the color of the little girl wearing shorts?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "222-1",
+      "video_id": "FlcVBKTSjRs",
+      "query": "How many spoons are used to make the holder in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "222-2",
+      "video_id": "FlcVBKTSjRs",
+      "query": "Which object does the holder made in this video visually resemble?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "222-3",
+      "video_id": "FlcVBKTSjRs",
+      "query": "What is the primary focus or main topic of this video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "244-1",
+      "video_id": "9v9NHoTXc-Q",
+      "query": "What color are the shoes worn by the boy with the white hat?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "244-2",
+      "video_id": "9v9NHoTXc-Q",
+      "query": "Which of the following objects is the pink satin high-heeled shoe placed on in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "244-3",
+      "video_id": "9v9NHoTXc-Q",
+      "query": "What is this video about?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "246-1",
+      "video_id": "frX8GujpmkI",
+      "query": "What is the emotion of the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "246-2",
+      "video_id": "frX8GujpmkI",
+      "query": "What is the woman wearing with a light green striped handbag in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "246-3",
+      "video_id": "frX8GujpmkI",
+      "query": "At the end of the video, how many people are there on the staircase along a coastal hillside?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "249-1",
+      "video_id": "OGQ7KwUXuBk",
+      "query": "What is the pregnant woman wearing in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "249-2",
+      "video_id": "OGQ7KwUXuBk",
+      "query": "Where did the video take place?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "249-3",
+      "video_id": "OGQ7KwUXuBk",
+      "query": "What is the total number of nominations received by the movie \"Oppenheimer\"?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "250-1",
+      "video_id": "2iHmlBmLKUE",
+      "query": "Which topic does the video cover?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "250-2",
+      "video_id": "2iHmlBmLKUE",
+      "query": "What is the capacity of the refill if the capacity of a bottle of perfume is 50mL?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "250-3",
+      "video_id": "2iHmlBmLKUE",
+      "query": "Which of the following best describes the shape of the perfume bottle?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "259-1",
+      "video_id": "RU8IfXp7LbE",
+      "query": "What time does the man in the video get up?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "259-2",
+      "video_id": "RU8IfXp7LbE",
+      "query": "Which activity is not shown in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "259-3",
+      "video_id": "RU8IfXp7LbE",
+      "query": "What does the man shown in the video do after swimming?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "266-1",
+      "video_id": "2gFxZmb0dMo",
+      "query": "What is the most likely role of the blonde woman in the video, clad in a blue T-shirt and black shorts?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "266-2",
+      "video_id": "2gFxZmb0dMo",
+      "query": "What are the people in the video doing in the lake?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "266-3",
+      "video_id": "2gFxZmb0dMo",
+      "query": "Which hair color does the little boy have while playing the guitar in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "295-1",
+      "video_id": "Lv7cYKTYE2g",
+      "query": "What color is Ms. Milani's boss' clothing in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "295-2",
+      "video_id": "Lv7cYKTYE2g",
+      "query": "What is the primary difference between Arbeitslosengeld and B\u00fcrgergeld, as depicted in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "295-3",
+      "video_id": "Lv7cYKTYE2g",
+      "query": "What is the overall message of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "316-1",
+      "video_id": "IaTaaNinolU",
+      "query": "Which of the following features can describe Hamlet in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "316-2",
+      "video_id": "IaTaaNinolU",
+      "query": "Which of the following events happened after Polonius's death?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "316-3",
+      "video_id": "IaTaaNinolU",
+      "query": "Why didn't the English king kill Hamlet?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "332-1",
+      "video_id": "zIbNJCSCEjk",
+      "query": "What event wasn't mentioned within the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "332-2",
+      "video_id": "zIbNJCSCEjk",
+      "query": "According to the video, how much did the central bank drop interest rates during the epidemic?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "332-3",
+      "video_id": "zIbNJCSCEjk",
+      "query": "Why does the price of apples go up in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "346-1",
+      "video_id": "MaAv2IVzqhM",
+      "query": "What is the main theme of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "346-2",
+      "video_id": "MaAv2IVzqhM",
+      "query": "What can be inferred about the location of LIGO Hanford in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "346-3",
+      "video_id": "MaAv2IVzqhM",
+      "query": "Which of the following gravitational wave detectors was featured in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "371-1",
+      "video_id": "7fnVcXfPe5c",
+      "query": "Which option correctly indicates the location of the \"psychological tip\" written in white on the board when illustrating the third suggestion in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "371-2",
+      "video_id": "7fnVcXfPe5c",
+      "query": "What does the visualization in the video most closely resemble?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "371-3",
+      "video_id": "7fnVcXfPe5c",
+      "query": "What is the purpose of drawing a bifurcated tree when introducing the threading?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "385-1",
+      "video_id": "bepwr1-CNRU",
+      "query": "Which of the following is correct for ranking Tesla models from shortest to longest 0-60 mph acceleration time based on the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "385-2",
+      "video_id": "bepwr1-CNRU",
+      "query": "What is this video about?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "385-3",
+      "video_id": "bepwr1-CNRU",
+      "query": "What is the driving range of Tesla Model X Long Range version on a single charge?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "407-1",
+      "video_id": "QxYHkKLaFmY",
+      "query": "What is covered on the ground of the castle?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "407-2",
+      "video_id": "QxYHkKLaFmY",
+      "query": "What color is the dragon?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "407-3",
+      "video_id": "QxYHkKLaFmY",
+      "query": "What is the creature do at last?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "417-1",
+      "video_id": "QrmxMNBhH2Q",
+      "query": "What does this video end with?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "417-2",
+      "video_id": "QrmxMNBhH2Q",
+      "query": "In the live show featured in the first half of this video, what hairstyle does the second member who starts to sing have?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "417-3",
+      "video_id": "QrmxMNBhH2Q",
+      "query": "Which of the following sections is not included in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "419-1",
+      "video_id": "3EQLFHRHpag",
+      "query": "The problems people encounter in the video are caused by what?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "419-2",
+      "video_id": "3EQLFHRHpag",
+      "query": "In which part of the video is a man wearing a red jersey interviewed?",
+      "intent": "clip_level",
+      "task_type": "Temporal Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "419-3",
+      "video_id": "3EQLFHRHpag",
+      "query": "What emotion is the song sung by the woman at the end of the video expressing?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "425-1",
+      "video_id": "HK13nVxBYxI",
+      "query": "How many people were interviewed in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "425-2",
+      "video_id": "HK13nVxBYxI",
+      "query": "What is the interviewed man's opinion on cryptocurrencies in the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "425-3",
+      "video_id": "HK13nVxBYxI",
+      "query": "According to the video, what has the price of Bitcoin reached in dollars?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "446-1",
+      "video_id": "ACvLYz9nHvg",
+      "query": "How many consecutive hits did player #39 in the video have in his first start?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "446-2",
+      "video_id": "ACvLYz9nHvg",
+      "query": "What country's practice game is this?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "446-3",
+      "video_id": "ACvLYz9nHvg",
+      "query": "What are most of the technical moves completed by the players in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "466-1",
+      "video_id": "UIX6f0xMQ2U",
+      "query": "How many times does the video show a long jump with a distance of 8 metres 53?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "466-2",
+      "video_id": "UIX6f0xMQ2U",
+      "query": "What is the order in which the following long jump processes appear in the video?\n\u2460 8.53m Rome 2018\n\u2461 8.53m London 2018\n\u2462 8.56m Shanghai 2018\n\u2463 8.53m Birmingham 2018",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "466-3",
+      "video_id": "UIX6f0xMQ2U",
+      "query": "Where and when was the longest jump in the video set?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "476-1",
+      "video_id": "DfZIv2FKWj4",
+      "query": "What is the score at the half time?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "476-2",
+      "video_id": "DfZIv2FKWj4",
+      "query": "Which team gets more scores at the second half time?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "476-3",
+      "video_id": "DfZIv2FKWj4",
+      "query": "What sport are the two teams of athletes playing?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "480-1",
+      "video_id": "awHc8IySU-I",
+      "query": "Among the games, which winner has the quickest finishing time?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "480-2",
+      "video_id": "awHc8IySU-I",
+      "query": "How many athletes successfully finished the game in 2010?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "480-3",
+      "video_id": "awHc8IySU-I",
+      "query": "How are the five moments of champion organized in this video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "515-1",
+      "video_id": "a7jZszvFpTY",
+      "query": "According to this video, in which order do the following events happened?\n(a) Forming a human pole.\n(b) Jumping through white hoops.\n(c) Forming a human cross.",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "515-2",
+      "video_id": "a7jZszvFpTY",
+      "query": "How do the performers end their performance?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "515-3",
+      "video_id": "a7jZszvFpTY",
+      "query": "What do the performers wear?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "526-1",
+      "video_id": "3EQzRz-V7uE",
+      "query": "At the beginning of this video, how many rounds of yellow thread are wrapped around the fingers?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "526-2",
+      "video_id": "3EQzRz-V7uE",
+      "query": "Which of the following options is NOT one of the purposes of red threads?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "526-3",
+      "video_id": "3EQzRz-V7uE",
+      "query": "What is this video mainly about?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "528-1",
+      "video_id": "biiLScgI3u4",
+      "query": "Which of the following ingredients is not used in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "528-2",
+      "video_id": "biiLScgI3u4",
+      "query": "How does the person weave the same colored thread?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "528-3",
+      "video_id": "biiLScgI3u4",
+      "query": "What kind of handicraft is made in this video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "535-1",
+      "video_id": "ooqdg9Wr-mo",
+      "query": "What food in the video is worth $750?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "535-2",
+      "video_id": "ooqdg9Wr-mo",
+      "query": "Which of the following food in the video is cheapest?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "535-3",
+      "video_id": "ooqdg9Wr-mo",
+      "query": "Inferring from the video, why does the man in the video choose the latter between caviar and roasted butter beans?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "540-1",
+      "video_id": "6DbsOZU8mBM",
+      "query": "Extrapolating from the video, what does the brand OSMO in the video sell?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "540-2",
+      "video_id": "6DbsOZU8mBM",
+      "query": "What is the third baked food in the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "540-3",
+      "video_id": "6DbsOZU8mBM",
+      "query": "What treat did the little hamster savor at the end of the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "560-1",
+      "video_id": "NeLj-gLWgug",
+      "query": "Which of the following options correctly sorts the sequence of events in the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "560-2",
+      "video_id": "NeLj-gLWgug",
+      "query": "What time does the male protagonist in the video go out to relax?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "560-3",
+      "video_id": "NeLj-gLWgug",
+      "query": "Which food was absent from the hero's last meal in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "561-1",
+      "video_id": "A30IuIjQYYg",
+      "query": "Which country is recorded by the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "561-2",
+      "video_id": "A30IuIjQYYg",
+      "query": "What is the correct order in which the activities appear in the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "561-3",
+      "video_id": "A30IuIjQYYg",
+      "query": "How many times does underwater photography appear in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "615-1",
+      "video_id": "LCfBYE97rFk",
+      "query": "What does Paula Scher often do when she sits down at her desk as depicted in the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "615-2",
+      "video_id": "LCfBYE97rFk",
+      "query": "According to what is shown in the video, what is not true about the design for local people after the disaster?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "615-3",
+      "video_id": "LCfBYE97rFk",
+      "query": "In line with the video evidence, which of the following features can not describe Paula Scher?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "621-1",
+      "video_id": "5LU_XY0z2ZY",
+      "query": "What is the theme of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "621-2",
+      "video_id": "5LU_XY0z2ZY",
+      "query": "What could be the key to truly combating and even preventing the disease that the video mainly talks about?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "621-3",
+      "video_id": "5LU_XY0z2ZY",
+      "query": "What could we do in our daily life to help prevent the disease that the video mainly talks about?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "721-1",
+      "video_id": "qd2ivr-5oEM",
+      "query": "Which of the following contents was NOT mentioned in the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "721-2",
+      "video_id": "qd2ivr-5oEM",
+      "query": "According to the content of the video, what position does Marineland's statement aim to express?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "721-3",
+      "video_id": "qd2ivr-5oEM",
+      "query": "In the middle section of the video, regarding the news about a ship colliding with a bridge, how do the news anchor and the guest judge when the first power outage occurred on the ship in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "747-1",
+      "video_id": "4qYqPmIO0v0",
+      "query": "What happened to the team on the counterattack after Sabonis' first steal?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "747-2",
+      "video_id": "4qYqPmIO0v0",
+      "query": "How many athletic goals did LIT score from the last technical statistic on shooting percentage before halftime to the end of the half?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "747-3",
+      "video_id": "4qYqPmIO0v0",
+      "query": "How many timeouts does the HUN actively consume throughout the game?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "753-1",
+      "video_id": "RwdvZLz-aSk",
+      "query": "What is this video mainly about?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "753-2",
+      "video_id": "RwdvZLz-aSk",
+      "query": "What is the video's evaluation of the main character's performance as a football coach?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "753-3",
+      "video_id": "RwdvZLz-aSk",
+      "query": "What is the video's assessment of the main character based on the details provided in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "760-1",
+      "video_id": "md6mZDhuR9s",
+      "query": "What is the central theme of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "760-2",
+      "video_id": "md6mZDhuR9s",
+      "query": "The video mentions the goal-scoring contributions of which players?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "760-3",
+      "video_id": "md6mZDhuR9s",
+      "query": "How would you assess the passing skills as suggested in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "762-1",
+      "video_id": "gTPHH880Cyc",
+      "query": "At the start of the race, why do the athletes line up as depicted in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "762-2",
+      "video_id": "gTPHH880Cyc",
+      "query": "In the video, why does a person suddenly appear in front of the leading team of runners when it is already 7,600 meters?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "762-3",
+      "video_id": "gTPHH880Cyc",
+      "query": "What happened to the championship-winning athlete in the video during the last 400 meters of the race?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "775-1",
+      "video_id": "Xjf5N9S3jAA",
+      "query": "According to what is shown in the video, how many match points and set points does the winner have before the last rally to win this match?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "775-2",
+      "video_id": "Xjf5N9S3jAA",
+      "query": "What is the main focus of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "775-3",
+      "video_id": "Xjf5N9S3jAA",
+      "query": "What does the volunteer squatting next to the middle line do after each rally in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "786-1",
+      "video_id": "P69idA8JO98",
+      "query": "How does Snow White come to meet the seven miners?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "786-2",
+      "video_id": "P69idA8JO98",
+      "query": "What is the Queen's fate in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "786-3",
+      "video_id": "P69idA8JO98",
+      "query": "What inference can be made about the actress on her interactions in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "787-1",
+      "video_id": "FkrIcmXvv18",
+      "query": "What is the main plot of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "787-2",
+      "video_id": "FkrIcmXvv18",
+      "query": "Based on the actions of the friar in the video, what can be inferred about his beliefs?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "787-3",
+      "video_id": "FkrIcmXvv18",
+      "query": "What does the decision of the two main characters in the video to get married tell us about their characters?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "800-1",
+      "video_id": "Cb91B0wZYLE",
+      "query": "What is the sequence in which the following magic tricks are performed in this video?\n(a) Joker inside the black Jacks sandwich is mysteriously replaced with the randomly chosen card.\n(b) The positions of Aces and random cards are swapped.\n(c) After a full circle of mixing up, the piles go back to where they started.\n(d) The order of cards is recovered from chaos.",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "800-2",
+      "video_id": "Cb91B0wZYLE",
+      "query": "What is the main focus of this video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "800-3",
+      "video_id": "Cb91B0wZYLE",
+      "query": "According to the video, which magic trick has a tutorial?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "823-1",
+      "video_id": "vDzNVHXc66U",
+      "query": "Which is the characteristic of the first wool craft with spoons?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "823-2",
+      "video_id": "vDzNVHXc66U",
+      "query": "Which ingredient is not used in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "823-3",
+      "video_id": "vDzNVHXc66U",
+      "query": "What is the main topic of this video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "840-1",
+      "video_id": "y9Fne3oUwX4",
+      "query": "Which food did the team that chose bananas also select from the following options?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "840-2",
+      "video_id": "y9Fne3oUwX4",
+      "query": "What letter of the alphabet does the two teams choose to eat differently when it comes to food?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "840-3",
+      "video_id": "y9Fne3oUwX4",
+      "query": "As one team enjoys pizza, how many tasks has the other team completed?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "844-1",
+      "video_id": "K7YNoRZMv2k",
+      "query": "In what chronological order did the following events take place?\n(a) The Prada brand was almost ceasing to exist.\n(b) The launch of the label Miu Miu.\n(c) Prada gained connections to royal families.\n(d) The arrival of Miuccia Prada.",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "844-2",
+      "video_id": "K7YNoRZMv2k",
+      "query": "What would happen if the daughter didn't assume control of Prada?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "844-3",
+      "video_id": "K7YNoRZMv2k",
+      "query": "Which item is not being displayed on the product showcase interface?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "858-1",
+      "video_id": "5i5Be73ESUc",
+      "query": "Which of the following things was not discussed by the heroine while driving to work?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "858-2",
+      "video_id": "5i5Be73ESUc",
+      "query": "What time does the heroine in the video get home from get off work?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "858-3",
+      "video_id": "5i5Be73ESUc",
+      "query": "Why did the heroine in the video go shopping at Trader joe's?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "868-1",
+      "video_id": "eZ5lFBPpRkM",
+      "query": "What is the relationship of the woman standing next to the main character in the video when he visits Jatilui?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "868-2",
+      "video_id": "eZ5lFBPpRkM",
+      "query": "When the people in the video saw the turtles for the first time, how many days into their journey was it?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "868-3",
+      "video_id": "eZ5lFBPpRkM",
+      "query": "What does the protagonist of the video record?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "syn_wv_4",
+      "video_id": "synthetic_vid_wv_4",
+      "query": "Give me an executive summary of this quarterly earnings call.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_9",
+      "video_id": "synthetic_vid_wv_4",
+      "query": "What was the general sentiment and outcome of the press conference?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_14",
+      "video_id": "synthetic_vid_wv_4",
+      "query": "What is the full narrative arc depicted in this concert recording?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_0",
+      "video_id": "synthetic_vid_fl_0",
+      "query": "What text is written on the whiteboard at 14:22?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_4",
+      "video_id": "synthetic_vid_fl_4",
+      "query": "Identify the license plate number of the red car shown in the driveway.",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_5",
+      "video_id": "synthetic_vid_fl_0",
+      "query": "What does the traffic sign say on the right side of the street?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_9",
+      "video_id": "synthetic_vid_fl_4",
+      "query": "Which stock ticker symbol is shown on the financial ticker banner?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_10",
+      "video_id": "synthetic_vid_fl_0",
+      "query": "What color are the player's gloves during the opening sequence?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_14",
+      "video_id": "synthetic_vid_fl_4",
+      "query": "What badge is pinned to the security officer's uniform?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_0",
+      "video_id": "synthetic_vid_cl_0",
+      "query": "Show me the moment the referee issues a red card to the player.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_1",
+      "video_id": "synthetic_vid_cl_1",
+      "query": "Find the segment where the speaker explains gradient descent optimization.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_4",
+      "video_id": "synthetic_vid_cl_4",
+      "query": "Find the clip where the presenter demonstrates the software installation steps.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_5",
+      "video_id": "synthetic_vid_cl_0",
+      "query": "Where does the suspect enter through the back door in the CCTV footage?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_6",
+      "video_id": "synthetic_vid_cl_1",
+      "query": "Play the highlight where the striker scores from outside the penalty box.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_9",
+      "video_id": "synthetic_vid_cl_4",
+      "query": "Find the interval where the athlete falls and gets back up.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_10",
+      "video_id": "synthetic_vid_cl_0",
+      "query": "Show the scene where the two characters reconcile in the park.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_11",
+      "video_id": "synthetic_vid_cl_1",
+      "query": "When does the rocket booster detach from the main cabin?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_14",
+      "video_id": "synthetic_vid_cl_4",
+      "query": "When does the surgeon perform the incision on the tissue?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    }
+  ],
+  "val": [
+    {
+      "query_id": "051-1",
+      "video_id": "Qyg_91gNHCc",
+      "query": "How many bridges can be spotted in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "051-2",
+      "video_id": "Qyg_91gNHCc",
+      "query": "What do the scenes shot on Indus River and Yangze River have in common?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "051-3",
+      "video_id": "Qyg_91gNHCc",
+      "query": "In which river's bank is it possible to see snow?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "094-1",
+      "video_id": "M69Sn3OERZo",
+      "query": "What color is the monkey depicted in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "094-2",
+      "video_id": "M69Sn3OERZo",
+      "query": "What animal saves the monkey in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "094-3",
+      "video_id": "M69Sn3OERZo",
+      "query": "What action does the monkey do after being rescued?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "127-1",
+      "video_id": "YlAefotZNAc",
+      "query": "What clothes were the boys being interviewed wearing?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "127-2",
+      "video_id": "YlAefotZNAc",
+      "query": "What is the mood of the people interviewed in the video who experienced the blizzard?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "127-3",
+      "video_id": "YlAefotZNAc",
+      "query": "According to the video, what is the reason why the interviewed man frequently observes snow?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "299-1",
+      "video_id": "g7PjwIzqyCQ",
+      "query": "What is the primary focus of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "299-2",
+      "video_id": "g7PjwIzqyCQ",
+      "query": "Where were the video clips of the mountain tour taken from among the following options?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "299-3",
+      "video_id": "g7PjwIzqyCQ",
+      "query": "What color of pants is the female commentator wearing in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "323-1",
+      "video_id": "URUJD5NEXC8",
+      "query": "Which cellular structure is responsible for receiving proteins according to the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "323-2",
+      "video_id": "URUJD5NEXC8",
+      "query": "Which components are part of the object described in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "323-3",
+      "video_id": "URUJD5NEXC8",
+      "query": "What is the correct chronological order in which the following parts of the video appear?\n(a) Human lungs.\n(b) Protein folding distortion.\n(c) Mice, plants and cells.",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "455-1",
+      "video_id": "KlbDo9o5SC8",
+      "query": "What are the players doing before the match formally begins, according to the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "455-2",
+      "video_id": "KlbDo9o5SC8",
+      "query": "In the match, which player commits the first foul?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "455-3",
+      "video_id": "KlbDo9o5SC8",
+      "query": "What do the match statistics in the bottom left corner of the video indicate at the match time 89:17?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "464-1",
+      "video_id": "ZQIZx5Oqw88",
+      "query": "In the introductions of the athletes at the beginning of the video, what is the sequence of the French athlete, the American athlete, and the South African athlete?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "464-2",
+      "video_id": "ZQIZx5Oqw88",
+      "query": "Which team in the video reached the finish line first?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "464-3",
+      "video_id": "ZQIZx5Oqw88",
+      "query": "In which baton handover process in the video did a player fall?",
+      "intent": "clip_level",
+      "task_type": "Temporal Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "467-1",
+      "video_id": "vf3sPa2W0sA",
+      "query": "What are the medals won by the athletes recorded in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "467-2",
+      "video_id": "vf3sPa2W0sA",
+      "query": "Which of the following times and places does not appear in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "467-3",
+      "video_id": "vf3sPa2W0sA",
+      "query": "What was the score of the silver medalist in the last match shown in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "489-1",
+      "video_id": "_w4XRiUVfY4",
+      "query": "How many people appear in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "489-2",
+      "video_id": "_w4XRiUVfY4",
+      "query": "Which institution is associated with Pitch Slapped in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "489-3",
+      "video_id": "_w4XRiUVfY4",
+      "query": "Based on the video, how is the group dressed for their performance?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "494-1",
+      "video_id": "a8IGDMrohnY",
+      "query": "What does the little magician wear?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "494-2",
+      "video_id": "a8IGDMrohnY",
+      "query": "What card does the male judge pick?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "494-3",
+      "video_id": "a8IGDMrohnY",
+      "query": "What is the magic the magician playing?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "547-1",
+      "video_id": "x-ccfWcbht4",
+      "query": "In which year did the main character in the video win his second Emmy?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "547-2",
+      "video_id": "x-ccfWcbht4",
+      "query": "How old is the woman in the video in 2019?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "547-3",
+      "video_id": "x-ccfWcbht4",
+      "query": "What is the correct chronological order in which the following looks appeared?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "605-1",
+      "video_id": "xKiRmesHWIA",
+      "query": "What's the main idea of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "605-2",
+      "video_id": "xKiRmesHWIA",
+      "query": "Which of the following things mentioned in the video was not the cause of the split of the country?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "605-3",
+      "video_id": "xKiRmesHWIA",
+      "query": "In the middle of the video a shield appears on a mountain in Central Europe, what does this stand for?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "610-1",
+      "video_id": "O7zcPvQDIMU",
+      "query": "What is the best title for this video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "610-2",
+      "video_id": "O7zcPvQDIMU",
+      "query": "In accordance with the video footage, which of the following events happened after the battle at Standford Bridge?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "610-3",
+      "video_id": "O7zcPvQDIMU",
+      "query": "Which of the following statements about William the Conquer is true based on the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "620-1",
+      "video_id": "mOiEOs3ZlT8",
+      "query": "What is the video mainly about?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "620-2",
+      "video_id": "mOiEOs3ZlT8",
+      "query": "In accordance with the video footage, what is not true about the portraits?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "620-3",
+      "video_id": "mOiEOs3ZlT8",
+      "query": "As depicted in the video, what does the cocked elbow in Copley's work reveal?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "653-1",
+      "video_id": "YtAL8y2lACs",
+      "query": "How many people does the Ross Ice Shelf team consist of?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "653-2",
+      "video_id": "YtAL8y2lACs",
+      "query": "Why was the team so cautious upon the helicopter's landing?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "653-3",
+      "video_id": "YtAL8y2lACs",
+      "query": "In line with the video evidence, how do the fractures form?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "738-1",
+      "video_id": "S8w44Tl5atk",
+      "query": "Why does the player take the five cards at the beginning of this video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "738-2",
+      "video_id": "S8w44Tl5atk",
+      "query": "What type of cards does the play require at the start of the game?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "738-3",
+      "video_id": "S8w44Tl5atk",
+      "query": "What is the occupation of the character that the player uses?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "790-1",
+      "video_id": "RgJVug6iNs8",
+      "query": "What is the central theme of the performance?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "790-2",
+      "video_id": "RgJVug6iNs8",
+      "query": "How does the story of the wolf conclude in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "790-3",
+      "video_id": "RgJVug6iNs8",
+      "query": "What can be inferred about the storyline of the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "855-1",
+      "video_id": "vzfTpidE5wg",
+      "query": "What is the process of boiling leaves in a pot that the girl introduces at the beginning of the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "855-2",
+      "video_id": "vzfTpidE5wg",
+      "query": "After organizing the clutter in the cabinet in the video, what is the main topic that the heroine discusses while sitting in front of the camera?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "855-3",
+      "video_id": "vzfTpidE5wg",
+      "query": "What is inside the Amazon package received by the female protagonist in the video used for?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "syn_wv_0",
+      "video_id": "synthetic_vid_wv_0",
+      "query": "Can you summarize the main discussion points of this corporate meeting?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_1",
+      "video_id": "synthetic_vid_wv_1",
+      "query": "Provide a comprehensive synopsis of the entire football match.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_5",
+      "video_id": "synthetic_vid_wv_0",
+      "query": "What was the primary conclusion reached by the panel at the end of the video?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_6",
+      "video_id": "synthetic_vid_wv_1",
+      "query": "Provide a high-level overview of everything that occurred in this CCTV stream.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_10",
+      "video_id": "synthetic_vid_wv_0",
+      "query": "Summarize the entire gameplay playthrough from start to finish.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_11",
+      "video_id": "synthetic_vid_wv_1",
+      "query": "Give me a bullet-point digest of this podcast episode.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_3",
+      "video_id": "synthetic_vid_cl_3",
+      "query": "Show the sequence where the musician plays the guitar solo.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_8",
+      "video_id": "synthetic_vid_cl_3",
+      "query": "Show the part where the chef adds garlic and olive oil to the pan.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_13",
+      "video_id": "synthetic_vid_cl_3",
+      "query": "Show me where the car spins out on the wet road.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    }
+  ],
+  "test": [
+    {
+      "query_id": "053-1",
+      "video_id": "DF_J3vCcbBA",
+      "query": "How does the color of lava change when exposed to the air for a short while?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "053-2",
+      "video_id": "DF_J3vCcbBA",
+      "query": "According to the video, how do the geologists collect lava safely?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "053-3",
+      "video_id": "DF_J3vCcbBA",
+      "query": "How do the geologists cool the lava down?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "060-1",
+      "video_id": "8TNPeimqOO0",
+      "query": "Which element doesn't show up in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "060-2",
+      "video_id": "8TNPeimqOO0",
+      "query": "According to the video, which of the following statements is not correct?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "060-3",
+      "video_id": "8TNPeimqOO0",
+      "query": "Which of the following facts is not caused by the iceberg mentioned in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "112-1",
+      "video_id": "MPfuSfiZ96A",
+      "query": "How many birds can be observed perched on the street lamp in the first half of the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "112-2",
+      "video_id": "MPfuSfiZ96A",
+      "query": "What do the people in the village show in the video used to illuminate the night?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "112-3",
+      "video_id": "MPfuSfiZ96A",
+      "query": "What is the purpose of collecting sap from a rubber tree in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "247-1",
+      "video_id": "uVR-DZQuRbM",
+      "query": "What is the role of the man speaking in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "247-2",
+      "video_id": "uVR-DZQuRbM",
+      "query": "What are the characteristics of the makeup in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "247-3",
+      "video_id": "uVR-DZQuRbM",
+      "query": "What is the color of the sponge ball used for applying foundation in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "268-1",
+      "video_id": "27YZLpw0M98",
+      "query": "What camera does the protagonist in the video use to shoot?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "268-2",
+      "video_id": "27YZLpw0M98",
+      "query": "What color clothing is the protagonist wearing while carrying a tripod over his shoulder?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "268-3",
+      "video_id": "27YZLpw0M98",
+      "query": "Which of the following topics is the most likely focus of this video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "358-1",
+      "video_id": "_qepWb_NVj4",
+      "query": "How many different points of views about the amount of continents are mentioned in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "358-2",
+      "video_id": "_qepWb_NVj4",
+      "query": "Which of the following statements about the Eight-Continents theory is true according to the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "358-3",
+      "video_id": "_qepWb_NVj4",
+      "query": "What's the third criteria promoted by Nick Mortimer that a continent must meet?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "462-1",
+      "video_id": "SBssmtYTJpM",
+      "query": "What is the first diving event shown in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "462-2",
+      "video_id": "SBssmtYTJpM",
+      "query": "Where and when was the diving scene in the video taken?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "462-3",
+      "video_id": "SBssmtYTJpM",
+      "query": "What is the last set of diving moves shown by the two female athletes in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "584-1",
+      "video_id": "lNvBXLbInXE",
+      "query": "What is the second yoga pranayama method demonstrated by the man in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "584-2",
+      "video_id": "lNvBXLbInXE",
+      "query": "Which exercise did the man in the video do that required him to block his nose?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "584-3",
+      "video_id": "lNvBXLbInXE",
+      "query": "What is the last move the man makes in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "613-1",
+      "video_id": "ElWG0_kjy_Y",
+      "query": "What is the main idea of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "613-2",
+      "video_id": "ElWG0_kjy_Y",
+      "query": "What is not true about the painting based on the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "613-3",
+      "video_id": "ElWG0_kjy_Y",
+      "query": "As depicted in the video, which of the following knowledge and techniques doesn't contribute to Mona Lisa's mysterious smile?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "637-1",
+      "video_id": "J5Npf2xJpag",
+      "query": "According to the given video, what is the main focus of it?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "637-2",
+      "video_id": "J5Npf2xJpag",
+      "query": "Why do the companies featured in the video face challenges when entering the IPO underwriting business?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "637-3",
+      "video_id": "J5Npf2xJpag",
+      "query": "How did the collapse of Long Term Capital Management (LTCM) affect Goldman Sachs in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "700-1",
+      "video_id": "1NYQf_OXDqI",
+      "query": "Based on the video, what is the relationship of Tom and Jerry when they meet the witch?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "700-2",
+      "video_id": "1NYQf_OXDqI",
+      "query": "How do Tom and Jerry share a similarity as depicted in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "700-3",
+      "video_id": "1NYQf_OXDqI",
+      "query": "In line with the video evidence, what is the weakness of the villain?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "732-1",
+      "video_id": "xvQOEdwAgj0",
+      "query": "Which is the position that is banned mostly from the game?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "732-2",
+      "video_id": "xvQOEdwAgj0",
+      "query": "As depicted in the video, how do the jungles of two teams start?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "732-3",
+      "video_id": "xvQOEdwAgj0",
+      "query": "How did the final battle unfold?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "766-1",
+      "video_id": "SB4NLADmT_k",
+      "query": "Which player is lying on the ground receiving treatment in the first half of the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "766-2",
+      "video_id": "SB4NLADmT_k",
+      "query": "What is the problem with Tosin OKE's presence in the game in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "766-3",
+      "video_id": "SB4NLADmT_k",
+      "query": "Which player in the video is always in the lead?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "768-1",
+      "video_id": "g8UiXbc19og",
+      "query": "Which of the following options correctly sequences the order in which the competition items appear in the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "768-2",
+      "video_id": "g8UiXbc19og",
+      "query": "Why did the Canadian athlete suddenly collapse during the game?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "768-3",
+      "video_id": "g8UiXbc19og",
+      "query": "What is the medal awarded to the first runner to reach the finish line in the 1500m run in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "799-1",
+      "video_id": "D0ZMmQjKn2Q",
+      "query": "Why does the magician fail in the first episode?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "799-2",
+      "video_id": "D0ZMmQjKn2Q",
+      "query": "In which order do the following events happen in this video?\n(a) Mr. Bean falls in love with the beautiful singer Roxy and has a wish to get an autograph from her. His attempts are mostly foiled by the bodyguard until he manages to get a kiss mark from Roxy using her handkerchief and Bean is happy.\n(b) Whilst digging for treasure, Mr. Bean builds his own metal detector and goes to hunt for treasure but fails. When he manages to get the treasure and bring it to his flat.\n(c) Mr. Bean and Irma are off for a day at the seaside, where his trunk gets accidentally swapped with that of a stage magician.\n(d) Bean attends a hypnotism show. He unwittingly volunteers to be hypnotised; when the hypnotist makes him think he's a dog, he runs away and then back at home chases Scrapper around the garden and the house.",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "799-3",
+      "video_id": "D0ZMmQjKn2Q",
+      "query": "How does Mr. Bean get off the plane when he finds the island is right down?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "syn_wv_2",
+      "video_id": "synthetic_vid_wv_2",
+      "query": "What is the overall topic presented in this university lecture?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_3",
+      "video_id": "synthetic_vid_wv_3",
+      "query": "Summarize the storyline and key events of this animation short.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_7",
+      "video_id": "synthetic_vid_wv_2",
+      "query": "What is the primary message or moral conveyed by this short film?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_8",
+      "video_id": "synthetic_vid_wv_3",
+      "query": "Can you outline all the chapters covered in this programming tutorial?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_12",
+      "video_id": "synthetic_vid_wv_2",
+      "query": "What are the major themes discussed across this entire documentary?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_13",
+      "video_id": "synthetic_vid_wv_3",
+      "query": "Explain the whole video and its main takeaways.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_1",
+      "video_id": "synthetic_vid_fl_1",
+      "query": "What is the current score displayed on the top-right scoreboard?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_2",
+      "video_id": "synthetic_vid_fl_2",
+      "query": "What color shirt is the speaker wearing in the first slide?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_3",
+      "video_id": "synthetic_vid_fl_3",
+      "query": "What is the brand logo on the laptop screen in the opening frame?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_6",
+      "video_id": "synthetic_vid_fl_1",
+      "query": "What error message is visible in the console terminal at 08:31?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_7",
+      "video_id": "synthetic_vid_fl_2",
+      "query": "What book title is the professor holding in the video thumbnail?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_8",
+      "video_id": "synthetic_vid_fl_3",
+      "query": "What icon is shown next to the user's name on the screen?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_11",
+      "video_id": "synthetic_vid_fl_1",
+      "query": "What is written on the runner's bib number at the finish line?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_12",
+      "video_id": "synthetic_vid_fl_2",
+      "query": "What phone model is advertised on the billboard at 02:10?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_13",
+      "video_id": "synthetic_vid_fl_3",
+      "query": "What is the date stamped at the bottom of the surveillance footage?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_2",
+      "video_id": "synthetic_vid_cl_2",
+      "query": "When does the lion begin chasing the gazelle across the river?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_7",
+      "video_id": "synthetic_vid_cl_2",
+      "query": "When did the argument break out during the city council meeting?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_12",
+      "video_id": "synthetic_vid_cl_2",
+      "query": "Find the gameplay clip where the player defeats the dungeon boss.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    }
+  ],
+  "test_with_ambiguous": [
+    {
+      "query_id": "053-1",
+      "video_id": "DF_J3vCcbBA",
+      "query": "How does the color of lava change when exposed to the air for a short while?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "053-2",
+      "video_id": "DF_J3vCcbBA",
+      "query": "According to the video, how do the geologists collect lava safely?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "053-3",
+      "video_id": "DF_J3vCcbBA",
+      "query": "How do the geologists cool the lava down?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "060-1",
+      "video_id": "8TNPeimqOO0",
+      "query": "Which element doesn't show up in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "060-2",
+      "video_id": "8TNPeimqOO0",
+      "query": "According to the video, which of the following statements is not correct?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "060-3",
+      "video_id": "8TNPeimqOO0",
+      "query": "Which of the following facts is not caused by the iceberg mentioned in the video?",
+      "intent": "frame_level",
+      "task_type": "Spatial Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "112-1",
+      "video_id": "MPfuSfiZ96A",
+      "query": "How many birds can be observed perched on the street lamp in the first half of the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "112-2",
+      "video_id": "MPfuSfiZ96A",
+      "query": "What do the people in the village show in the video used to illuminate the night?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "112-3",
+      "video_id": "MPfuSfiZ96A",
+      "query": "What is the purpose of collecting sap from a rubber tree in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "247-1",
+      "video_id": "uVR-DZQuRbM",
+      "query": "What is the role of the man speaking in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "247-2",
+      "video_id": "uVR-DZQuRbM",
+      "query": "What are the characteristics of the makeup in the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "247-3",
+      "video_id": "uVR-DZQuRbM",
+      "query": "What is the color of the sponge ball used for applying foundation in the video?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "268-1",
+      "video_id": "27YZLpw0M98",
+      "query": "What camera does the protagonist in the video use to shoot?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "268-2",
+      "video_id": "27YZLpw0M98",
+      "query": "What color clothing is the protagonist wearing while carrying a tripod over his shoulder?",
+      "intent": "frame_level",
+      "task_type": "Attribute Perception",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "268-3",
+      "video_id": "27YZLpw0M98",
+      "query": "Which of the following topics is the most likely focus of this video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "358-1",
+      "video_id": "_qepWb_NVj4",
+      "query": "How many different points of views about the amount of continents are mentioned in the video?",
+      "intent": "clip_level",
+      "task_type": "Counting Problem",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "358-2",
+      "video_id": "_qepWb_NVj4",
+      "query": "Which of the following statements about the Eight-Continents theory is true according to the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "358-3",
+      "video_id": "_qepWb_NVj4",
+      "query": "What's the third criteria promoted by Nick Mortimer that a continent must meet?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "462-1",
+      "video_id": "SBssmtYTJpM",
+      "query": "What is the first diving event shown in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "462-2",
+      "video_id": "SBssmtYTJpM",
+      "query": "Where and when was the diving scene in the video taken?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "462-3",
+      "video_id": "SBssmtYTJpM",
+      "query": "What is the last set of diving moves shown by the two female athletes in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "584-1",
+      "video_id": "lNvBXLbInXE",
+      "query": "What is the second yoga pranayama method demonstrated by the man in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "584-2",
+      "video_id": "lNvBXLbInXE",
+      "query": "Which exercise did the man in the video do that required him to block his nose?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "584-3",
+      "video_id": "lNvBXLbInXE",
+      "query": "What is the last move the man makes in the video?",
+      "intent": "frame_level",
+      "task_type": "OCR Problems",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "613-1",
+      "video_id": "ElWG0_kjy_Y",
+      "query": "What is the main idea of the video?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "613-2",
+      "video_id": "ElWG0_kjy_Y",
+      "query": "What is not true about the painting based on the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "613-3",
+      "video_id": "ElWG0_kjy_Y",
+      "query": "As depicted in the video, which of the following knowledge and techniques doesn't contribute to Mona Lisa's mysterious smile?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "637-1",
+      "video_id": "J5Npf2xJpag",
+      "query": "According to the given video, what is the main focus of it?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "637-2",
+      "video_id": "J5Npf2xJpag",
+      "query": "Why do the companies featured in the video face challenges when entering the IPO underwriting business?",
+      "intent": "whole_video",
+      "task_type": "Information Synopsis",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "637-3",
+      "video_id": "J5Npf2xJpag",
+      "query": "How did the collapse of Long Term Capital Management (LTCM) affect Goldman Sachs in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "700-1",
+      "video_id": "1NYQf_OXDqI",
+      "query": "Based on the video, what is the relationship of Tom and Jerry when they meet the witch?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "700-2",
+      "video_id": "1NYQf_OXDqI",
+      "query": "How do Tom and Jerry share a similarity as depicted in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "700-3",
+      "video_id": "1NYQf_OXDqI",
+      "query": "In line with the video evidence, what is the weakness of the villain?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "732-1",
+      "video_id": "xvQOEdwAgj0",
+      "query": "Which is the position that is banned mostly from the game?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "732-2",
+      "video_id": "xvQOEdwAgj0",
+      "query": "As depicted in the video, how do the jungles of two teams start?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "732-3",
+      "video_id": "xvQOEdwAgj0",
+      "query": "How did the final battle unfold?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "766-1",
+      "video_id": "SB4NLADmT_k",
+      "query": "Which player is lying on the ground receiving treatment in the first half of the video?",
+      "intent": "frame_level",
+      "task_type": "Object Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "766-2",
+      "video_id": "SB4NLADmT_k",
+      "query": "What is the problem with Tosin OKE's presence in the game in the video?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "766-3",
+      "video_id": "SB4NLADmT_k",
+      "query": "Which player in the video is always in the lead?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "768-1",
+      "video_id": "g8UiXbc19og",
+      "query": "Which of the following options correctly sequences the order in which the competition items appear in the video?",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "768-2",
+      "video_id": "g8UiXbc19og",
+      "query": "Why did the Canadian athlete suddenly collapse during the game?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "768-3",
+      "video_id": "g8UiXbc19og",
+      "query": "What is the medal awarded to the first runner to reach the finish line in the 1500m run in the video?",
+      "intent": "clip_level",
+      "task_type": "Object Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "799-1",
+      "video_id": "D0ZMmQjKn2Q",
+      "query": "Why does the magician fail in the first episode?",
+      "intent": "clip_level",
+      "task_type": "Action Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "799-2",
+      "video_id": "D0ZMmQjKn2Q",
+      "query": "In which order do the following events happen in this video?\n(a) Mr. Bean falls in love with the beautiful singer Roxy and has a wish to get an autograph from her. His attempts are mostly foiled by the bodyguard until he manages to get a kiss mark from Roxy using her handkerchief and Bean is happy.\n(b) Whilst digging for treasure, Mr. Bean builds his own metal detector and goes to hunt for treasure but fails. When he manages to get the treasure and bring it to his flat.\n(c) Mr. Bean and Irma are off for a day at the seaside, where his trunk gets accidentally swapped with that of a stage magician.\n(d) Bean attends a hypnotism show. He unwittingly volunteers to be hypnotised; when the hypnotist makes him think he's a dog, he runs away and then back at home chases Scrapper around the garden and the house.",
+      "intent": "clip_level",
+      "task_type": "Temporal Reasoning",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "799-3",
+      "video_id": "D0ZMmQjKn2Q",
+      "query": "How does Mr. Bean get off the plane when he finds the island is right down?",
+      "intent": "clip_level",
+      "task_type": "Action Recognition",
+      "source": "videomme_sample10"
+    },
+    {
+      "query_id": "syn_wv_2",
+      "video_id": "synthetic_vid_wv_2",
+      "query": "What is the overall topic presented in this university lecture?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_3",
+      "video_id": "synthetic_vid_wv_3",
+      "query": "Summarize the storyline and key events of this animation short.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_7",
+      "video_id": "synthetic_vid_wv_2",
+      "query": "What is the primary message or moral conveyed by this short film?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_8",
+      "video_id": "synthetic_vid_wv_3",
+      "query": "Can you outline all the chapters covered in this programming tutorial?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_12",
+      "video_id": "synthetic_vid_wv_2",
+      "query": "What are the major themes discussed across this entire documentary?",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_wv_13",
+      "video_id": "synthetic_vid_wv_3",
+      "query": "Explain the whole video and its main takeaways.",
+      "intent": "whole_video",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_1",
+      "video_id": "synthetic_vid_fl_1",
+      "query": "What is the current score displayed on the top-right scoreboard?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_2",
+      "video_id": "synthetic_vid_fl_2",
+      "query": "What color shirt is the speaker wearing in the first slide?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_3",
+      "video_id": "synthetic_vid_fl_3",
+      "query": "What is the brand logo on the laptop screen in the opening frame?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_6",
+      "video_id": "synthetic_vid_fl_1",
+      "query": "What error message is visible in the console terminal at 08:31?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_7",
+      "video_id": "synthetic_vid_fl_2",
+      "query": "What book title is the professor holding in the video thumbnail?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_8",
+      "video_id": "synthetic_vid_fl_3",
+      "query": "What icon is shown next to the user's name on the screen?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_11",
+      "video_id": "synthetic_vid_fl_1",
+      "query": "What is written on the runner's bib number at the finish line?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_12",
+      "video_id": "synthetic_vid_fl_2",
+      "query": "What phone model is advertised on the billboard at 02:10?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_fl_13",
+      "video_id": "synthetic_vid_fl_3",
+      "query": "What is the date stamped at the bottom of the surveillance footage?",
+      "intent": "frame_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_2",
+      "video_id": "synthetic_vid_cl_2",
+      "query": "When does the lion begin chasing the gazelle across the river?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_7",
+      "video_id": "synthetic_vid_cl_2",
+      "query": "When did the argument break out during the city council meeting?",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_cl_12",
+      "video_id": "synthetic_vid_cl_2",
+      "query": "Find the gameplay clip where the player defeats the dungeon boss.",
+      "intent": "clip_level",
+      "source": "synthetic_domain_template"
+    },
+    {
+      "query_id": "syn_amb_0",
+      "video_id": "synthetic_vid_amb_0",
+      "query": "the dog",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_1",
+      "video_id": "synthetic_vid_amb_1",
+      "query": "show stuff",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_2",
+      "video_id": "synthetic_vid_amb_2",
+      "query": "what happened and what was on the slide and give me everything",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_3",
+      "video_id": "synthetic_vid_amb_0",
+      "query": "video",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_4",
+      "video_id": "synthetic_vid_amb_1",
+      "query": "database tutorial details",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_5",
+      "video_id": "synthetic_vid_amb_2",
+      "query": "tell me about it",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_6",
+      "video_id": "synthetic_vid_amb_0",
+      "query": "find things",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_7",
+      "video_id": "synthetic_vid_amb_1",
+      "query": "play it",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_8",
+      "video_id": "synthetic_vid_amb_2",
+      "query": "check the presentation overview and the slide text at the same time",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    },
+    {
+      "query_id": "syn_amb_9",
+      "video_id": "synthetic_vid_amb_0",
+      "query": "something cool",
+      "intent": "ambiguous",
+      "source": "synthetic_ambiguous_challenge"
+    }
+  ]
+}

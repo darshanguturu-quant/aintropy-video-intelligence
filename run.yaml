@@ -6,10 +6,26 @@ setup_commands:
   - "pip install -r requirements.txt"
 
 run_commands:
+  # CLI Verification & Parameter Inspection
   - "python src/main.py --help"
+
+  # Task 1: Cascaded Hybrid Video Type Classifier (Metadata Fast Gate + CLIP ViT-B/32 Refinement)
   - "python src/main.py benchmark-classifier-cascade"
+
+  # Task 2: Cascaded Hybrid Query Intent Router (Sublinear TF-IDF Gate + MiniLM Dense Embeddings)
+  - "python src/main.py benchmark-intent-cascade"
+
+  # Task 4: Content-Aware Intelligent Video Chunking Benchmark (Multi-Signal Scene & Cut Boundary Analysis)
+  - "python src/main.py benchmark-chunker"
+
+  # Task 3: Metadata-Driven Lossy Video Conversion & Break-Even Analytical ROI Engine
+  - "python src/main.py analyze-conversion --dry-run"
+
+  # Task 5: Multimodal Video Retrieval Benchmark Builder & Cross-Dataset Transfer Matrix Evaluator
+  - "python src/main.py build-benchmark --videomme test.jsonl --output artifacts/retrieval_benchmark.json"
+  - "python src/main.py evaluate-benchmark --benchmark artifacts/retrieval_benchmark.json --output artifacts/retrieval_metrics.json"
 
 test_commands:
   - "python -m pytest tests/ -v"
 
-notes: "Task 1: Cascaded Hybrid Video Type Classifier. Runs on lightweight multi-core CPU. Stage 1 uses metadata and coarse color features; Stage 2 uses adaptive frame sampling and CLIP embeddings for uncertain predictions."
+notes: "AIntropy Video Intelligence Platform: Tasks 1 through 5 fully implemented and validated on CPU. Task 1 (Cascaded Hybrid Video Type Classifier), Task 2 (Cascaded Query Intent Router with Bayes-optimal utility), Task 3 (Metadata-Driven Lossy Conversion with Break-Even ROI Engine), Task 4 (Content-Aware Intelligent Video Chunker with sliding overlap), Task 5 (Retrieval Benchmark Builder & 3x3 Cross-Dataset Transfer Evaluator with anti-leakage GroupKFold)."

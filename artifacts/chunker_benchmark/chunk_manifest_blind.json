@@ -8,8 +8,8 @@
   "num_chunks": 6,
   "average_chunk_duration_s": 20.0,
   "overlap_ratio": 0.0,
-  "processing_time_s": 0.2893,
-  "throughput_factor": 414.73,
+  "processing_time_s": 0.1974,
+  "throughput_factor": 607.77,
   "metadata": {},
   "parent_segments": [
     {

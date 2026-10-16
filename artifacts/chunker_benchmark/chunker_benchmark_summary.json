@@ -12,7 +12,7 @@
     "min_chunk_duration_s": 12.0,
     "max_chunk_duration_s": 60.0,
     "num_chunks": 3,
-    "throughput_factor": 1920000.1,
+    "throughput_factor": 1932366.9,
     "avg_boundary_distance_s": 7.0,
     "processing_time_s": 0.0001
   },
@@ -29,9 +29,9 @@
     "min_chunk_duration_s": 20.0,
     "max_chunk_duration_s": 20.0,
     "num_chunks": 6,
-    "throughput_factor": 414.7,
+    "throughput_factor": 607.8,
     "avg_boundary_distance_s": 0.0,
-    "processing_time_s": 0.2893
+    "processing_time_s": 0.1974
   },
   "intelligent_content_aware": {
     "model_name": "intelligent_content_aware",
@@ -46,8 +46,8 @@
     "min_chunk_duration_s": 60.0,
     "max_chunk_duration_s": 66.0,
     "num_chunks": 2,
-    "throughput_factor": 325.2,
+    "throughput_factor": 581.8,
     "avg_boundary_distance_s": 0.0,
-    "processing_time_s": 0.369
+    "processing_time_s": 0.2063
   }
 }

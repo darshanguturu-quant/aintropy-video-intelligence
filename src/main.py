@@ -35,7 +35,12 @@ from src.classifier.stage1 import Stage1Classifier, Stage1Features, DEFAULT_CLAS
 from src.classifier.stage2 import Stage2Classifier
 from src.classifier.cascade import CascadedClassifier, CascadeResult
 from src.classifier.baselines import MobileNetV3Classifier, BenchmarkRunner
-from src.dataset import inspect_videomme_dataset, create_synthetic_benchmark_dataset, load_manifest_csv
+from src.dataset import (
+    inspect_videomme_dataset,
+    create_synthetic_benchmark_dataset,
+    load_manifest_csv,
+    generate_synthetic_video,
+)
 from src.transcoder import (
     VideoProfilerFFprobe,
     ConversionDecisionEngine,
@@ -443,10 +448,14 @@ def handle_benchmark_classifier_cascade(args) -> None:
         print(f"  * Artifacts saved to:  {save_dir}/benchmark_results.json")
 def handle_analyze_conversion(args) -> None:
     """Task 3: Analyze video conversion ROI, break-even trade-offs, and benchmark candidate codecs."""
-    video_path = args.video
-    if not os.path.exists(video_path):
-        print(f"Error: video not found at {video_path}", file=sys.stderr)
-        sys.exit(1)
+    video_path = getattr(args, "video", None)
+    if not video_path or not os.path.exists(video_path):
+        logger.info("No video path provided or video not found; generating synthetic sample video for analysis...")
+        temp_dir = os.path.join(getattr(args, "output_dir", "artifacts"), "synthetic_sample")
+        os.makedirs(temp_dir, exist_ok=True)
+        video_path = os.path.join(temp_dir, "sample_benchmark.mp4")
+        if not os.path.exists(video_path):
+            generate_synthetic_video(video_path, video_type="sports", duration_s=10.0, fps=15)
 
     cost_params = CostModelParameters(
         expected_vlm_passes=getattr(args, "expected_passes", 5),
@@ -551,10 +560,14 @@ def handle_analyze_conversion(args) -> None:
 
 def handle_chunk_video(args) -> None:
     """Execute content-aware adaptive video chunking and emit hierarchical JSON manifest."""
-    video_path = args.video
-    if not os.path.exists(video_path):
-        print(f"Error: video not found at {video_path}", file=sys.stderr)
-        sys.exit(1)
+    video_path = getattr(args, "video", None)
+    if not video_path or not os.path.exists(video_path):
+        logger.info("No video path provided or video not found; generating synthetic sample video for chunking...")
+        temp_dir = os.path.join("artifacts", "synthetic_sample")
+        os.makedirs(temp_dir, exist_ok=True)
+        video_path = os.path.join(temp_dir, "sample_chunk_input.mp4")
+        if not os.path.exists(video_path):
+            generate_synthetic_video(video_path, video_type=getattr(args, "type", "sports"), duration_s=45.0, fps=15)
 
     policy = get_policy(
         video_type=getattr(args, "type", None) or getattr(args, "policy", "general"),
@@ -798,7 +811,7 @@ def main():
 
     # --- Task 3: Lossy Conversion & Break-Even Verbs ---
     p_conv = subparsers.add_parser("analyze-conversion", aliases=["transcode"], help="Analyze video conversion ROI, break-even trade-offs, and benchmark codecs")
-    p_conv.add_argument("--video", "-v", type=str, required=True, help="Path to video file")
+    p_conv.add_argument("--video", "-v", type=str, default=None, help="Path to video file (optional: generates benchmark sample if omitted)")
     p_conv.add_argument("--dry-run", action="store_true", help="Perform pre-transcode break-even analysis without re-encoding")
     p_conv.add_argument("--transcode", action="store_true", help="Execute transcoding if economically beneficial")
     p_conv.add_argument("--force", action="store_true", help="Force transcoding even if recommendation is BYPASS or KEEP_ORIGINAL")
@@ -812,7 +825,7 @@ def main():
 
     # --- Task 4: Intelligent Video Chunking Verbs ---
     p_chunk = subparsers.add_parser("chunk-video", aliases=["chunk"], help="Partition video into content-aware adaptive chunks")
-    p_chunk.add_argument("--video", "-v", type=str, required=True, help="Path to input video file")
+    p_chunk.add_argument("--video", "-v", type=str, default=None, help="Path to input video file (optional: generates benchmark sample if omitted)")
     p_chunk.add_argument("--type", "-t", type=str, default="general", help="Video domain category (meetings, sports, news_lecture, etc.)")
     p_chunk.add_argument("--policy", type=str, default=None, help="Policy name or preset")
     p_chunk.add_argument("--output", "-o", type=str, default=None, help="Destination JSON path for chunk manifest")

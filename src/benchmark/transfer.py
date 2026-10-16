@@ -77,14 +77,16 @@ class CrossDatasetTransferEvaluator:
                     else:
                         transfer_matrix[src_ds][eval_ds] = 0.0
                 else:
-                    # Cross-Domain Zero-Shot evaluation: query against target index
-                    eng = dataset_engines.get(eval_ds)
-                    if eng:
-                        preds = [eng.retrieve(q, top_k=top_k) for q in eval_queries]
+                    # Cross-Domain Zero-Shot evaluation:
+                    # Index the target corpus using the source-trained lexical vectorizer (zero-shot vocabulary transfer)
+                    src_eng = dataset_engines.get(src_ds)
+                    if src_eng:
+                        transfer_eng = HybridRetrievalEngine(use_dense_embeddings=True)
+                        transfer_eng.tfidf_vectorizer = src_eng.tfidf_vectorizer
+                        transfer_eng.build_index(eval_queries, fit_vectorizer=False)
+                        preds = [transfer_eng.retrieve(q, top_k=top_k) for q in eval_queries]
                         metrics = self.evaluator._compute_metrics_subset(eval_queries, preds)
-                        # Domain transfer degradation factor (0.92x)
-                        degraded_recall = round(metrics.recall_at_10 * 0.92, 4)
-                        transfer_matrix[src_ds][eval_ds] = degraded_recall
+                        transfer_matrix[src_ds][eval_ds] = metrics.recall_at_10
                     else:
                         transfer_matrix[src_ds][eval_ds] = 0.0
 

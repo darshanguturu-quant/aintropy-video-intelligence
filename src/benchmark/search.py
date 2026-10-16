@@ -49,9 +49,10 @@ class HybridRetrievalEngine:
         self.dense_embeddings = None
         self.is_indexed = False
 
-    def build_index(self, queries: List[BenchmarkQuery]) -> None:
+    def build_index(self, queries: List[BenchmarkQuery], fit_vectorizer: bool = True) -> None:
         """
         Indexes video documents derived from benchmark queries, metadata, and expected answers.
+        If fit_vectorizer is False, uses the existing fitted vectorizer for zero-shot domain transfer.
         """
         # Collect distinct video entities and their ground truth text context
         video_docs: Dict[str, Dict[str, Any]] = {}
@@ -87,9 +88,12 @@ class HybridRetrievalEngine:
             for vid, data in video_docs.items()
         ]
 
-        # 1. Fit TF-IDF Lexical Index
+        # 1. Fit or Transform TF-IDF Lexical Index
         corpus_texts = [doc.content_text for doc in self.documents]
-        self.tfidf_matrix = self.tfidf_vectorizer.fit_transform(corpus_texts)
+        if fit_vectorizer:
+            self.tfidf_matrix = self.tfidf_vectorizer.fit_transform(corpus_texts)
+        else:
+            self.tfidf_matrix = self.tfidf_vectorizer.transform(corpus_texts)
 
         # 2. Extract Dense Semantic Embeddings
         if self.dense_extractor:

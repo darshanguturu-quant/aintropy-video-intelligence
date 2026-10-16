@@ -18,3 +18,5 @@ venv/
 # Temporary / Scratch
 *.tmp
 *.log
+derived/
+artifacts/synthetic_sample/

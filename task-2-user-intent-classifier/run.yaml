@@ -1,0 +1,15 @@
+# AIntropy Evaluation Runner Configuration
+# Grader Bot runs these commands exactly as written, in this order, from a fresh checkout.
+# Keep every command non-interactive and idempotent.
+
+setup_commands:
+  - "pip install -r requirements.txt"
+
+run_commands:
+  - "python src/main.py --help"
+  - "python src/main.py benchmark-intent-cascade"
+
+test_commands:
+  - "pytest tests/ -v"
+
+notes: "Task 2: Cascaded Hybrid Query Intent Router with Bayes-optimal utility layer."
